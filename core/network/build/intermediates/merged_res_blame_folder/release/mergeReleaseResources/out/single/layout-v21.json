@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.uriolus.agenda2agenda.core.network-release-28:/layout-v21/notification_template_icon_group.xml",
+        "source": "com.uriolus.agenda2agenda.core.network-core-1.9.0-21:/layout-v21/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.network-release-28:/layout-v21/notification_action_tombstone.xml",
+        "source": "com.uriolus.agenda2agenda.core.network-core-1.9.0-21:/layout-v21/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.network-release-28:/layout-v21/notification_template_custom_big.xml",
+        "source": "com.uriolus.agenda2agenda.core.network-core-1.9.0-21:/layout-v21/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.network-release-28:/layout-v21/notification_action.xml",
+        "source": "com.uriolus.agenda2agenda.core.network-core-1.9.0-21:/layout-v21/notification_action.xml"
+    }
+]

@@ -1,0 +1,1 @@
+com.uriolus.agenda2agenda.core.data

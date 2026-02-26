@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.uriolus.agenda2agenda.core.domain.usecase.CalculateOverlapsUseCaseTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-02-26T12:40:14.945Z" hostname="Oriols-M4-Max.local" time="0.014">
+  <properties/>
+  <testcase name="when no events, returns empty set" classname="com.uriolus.agenda2agenda.core.domain.usecase.CalculateOverlapsUseCaseTest" time="0.004"/>
+  <testcase name="when events overlap completely, returns both ids" classname="com.uriolus.agenda2agenda.core.domain.usecase.CalculateOverlapsUseCaseTest" time="0.009"/>
+  <testcase name="when three events overlap in a chain, returns all ids" classname="com.uriolus.agenda2agenda.core.domain.usecase.CalculateOverlapsUseCaseTest" time="0.0"/>
+  <testcase name="when single event, returns empty set" classname="com.uriolus.agenda2agenda.core.domain.usecase.CalculateOverlapsUseCaseTest" time="0.0"/>
+  <testcase name="when events overlap partially, returns both ids" classname="com.uriolus.agenda2agenda.core.domain.usecase.CalculateOverlapsUseCaseTest" time="0.0"/>
+  <testcase name="when events do not overlap, returns empty set" classname="com.uriolus.agenda2agenda.core.domain.usecase.CalculateOverlapsUseCaseTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

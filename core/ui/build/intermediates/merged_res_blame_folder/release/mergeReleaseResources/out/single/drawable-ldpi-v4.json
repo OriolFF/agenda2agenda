@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.uriolus.agenda2agenda.core.ui-release-48:/drawable-ldpi-v4/ic_call_answer_low.png",
+        "source": "com.uriolus.agenda2agenda.core.ui-core-1.13.1-13:/drawable-ldpi-v4/ic_call_answer_low.png"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.ui-release-48:/drawable-ldpi-v4/ic_call_decline.png",
+        "source": "com.uriolus.agenda2agenda.core.ui-core-1.13.1-13:/drawable-ldpi-v4/ic_call_decline.png"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.ui-release-48:/drawable-ldpi-v4/ic_call_answer_video.png",
+        "source": "com.uriolus.agenda2agenda.core.ui-core-1.13.1-13:/drawable-ldpi-v4/ic_call_answer_video.png"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.ui-release-48:/drawable-ldpi-v4/ic_call_decline_low.png",
+        "source": "com.uriolus.agenda2agenda.core.ui-core-1.13.1-13:/drawable-ldpi-v4/ic_call_decline_low.png"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.ui-release-48:/drawable-ldpi-v4/ic_call_answer_video_low.png",
+        "source": "com.uriolus.agenda2agenda.core.ui-core-1.13.1-13:/drawable-ldpi-v4/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.ui-release-48:/drawable-ldpi-v4/ic_call_answer.png",
+        "source": "com.uriolus.agenda2agenda.core.ui-core-1.13.1-13:/drawable-ldpi-v4/ic_call_answer.png"
+    }
+]

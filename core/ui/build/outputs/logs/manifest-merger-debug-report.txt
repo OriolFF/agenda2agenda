@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml:2:13-83
+INJECTED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml:2:13-83
+	package
+		INJECTED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml
+	xmlns:android
+		ADDED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml:2:23-81
+uses-sdk
+INJECTED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml reason: use-sdk injection requested
+INJECTED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml
+INJECTED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml
+	android:targetSdkVersion
+		INJECTED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml
+	android:minSdkVersion
+		INJECTED from /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/ui/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest8596080060287753351.xml

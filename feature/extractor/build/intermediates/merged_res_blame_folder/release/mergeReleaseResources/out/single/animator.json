@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.uriolus.agenda2agenda.feature.extractor-release-50:/animator/fragment_fade_enter.xml",
+        "source": "com.uriolus.agenda2agenda.feature.extractor-fragment-1.6.2-39:/animator/fragment_fade_enter.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.feature.extractor-release-50:/animator/fragment_close_enter.xml",
+        "source": "com.uriolus.agenda2agenda.feature.extractor-fragment-1.6.2-39:/animator/fragment_close_enter.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.feature.extractor-release-50:/animator/fragment_close_exit.xml",
+        "source": "com.uriolus.agenda2agenda.feature.extractor-fragment-1.6.2-39:/animator/fragment_close_exit.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.feature.extractor-release-50:/animator/fragment_open_exit.xml",
+        "source": "com.uriolus.agenda2agenda.feature.extractor-fragment-1.6.2-39:/animator/fragment_open_exit.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.feature.extractor-release-50:/animator/fragment_open_enter.xml",
+        "source": "com.uriolus.agenda2agenda.feature.extractor-fragment-1.6.2-39:/animator/fragment_open_enter.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.feature.extractor-release-50:/animator/fragment_fade_exit.xml",
+        "source": "com.uriolus.agenda2agenda.feature.extractor-fragment-1.6.2-39:/animator/fragment_fade_exit.xml"
+    }
+]

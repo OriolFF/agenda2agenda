@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.uriolus.agenda2agenda.core.data-release-31:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml",
+        "source": "com.uriolus.agenda2agenda.core.data-appcompat-1.6.1-14:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml"
+    },
+    {
+        "merged": "com.uriolus.agenda2agenda.core.data-release-31:/layout-watch-v20/abc_alert_dialog_title_material.xml",
+        "source": "com.uriolus.agenda2agenda.core.data-appcompat-1.6.1-14:/layout-watch-v20/abc_alert_dialog_title_material.xml"
+    }
+]

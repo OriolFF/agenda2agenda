@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.uriolus.agenda2agenda.feature.extractor-release-50:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/Users/oriol/.gradle/caches/9.2.1/transforms/6377cafef9cca10b2a4f0350ac90f14d/transformed/appcompat-1.6.1/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.uriolus.agenda2agenda.feature.extractor-mergeReleaseResources-48:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/Users/oriol/.gradle/caches/9.2.1/transforms/6377cafef9cca10b2a4f0350ac90f14d/transformed/appcompat-1.6.1/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

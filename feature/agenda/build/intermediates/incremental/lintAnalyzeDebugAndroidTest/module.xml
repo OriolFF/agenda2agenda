@@ -1,0 +1,20 @@
+<lint-module
+    format="1"
+    dir="/Users/oriol/Documents/development/projectes/Agenda2Agenda2/feature/agenda"
+    name=":feature:agenda"
+    type="LIBRARY"
+    maven="Agenda2Agenda.feature:agenda:unspecified"
+    agpVersion="9.0.1"
+    buildFolder="build"
+    bootClassPath="/Users/oriol/Library/Android/sdk/platforms/android-36.1/android.jar:/Users/oriol/Library/Android/sdk/build-tools/36.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="11"
+    compileTarget="android-36.1"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="debug"/>
+</lint-module>

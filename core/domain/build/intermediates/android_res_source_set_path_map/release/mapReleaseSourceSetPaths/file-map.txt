@@ -1,0 +1,7 @@
+com.uriolus.agenda2agenda.core.domain-pngs-0 /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/domain/build/generated/res/pngs/release
+com.uriolus.agenda2agenda.core.domain-updated_navigation_xml-1 /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/domain/build/generated/updated_navigation_xml/release
+com.uriolus.agenda2agenda.core.domain-mergeReleaseResources-2 /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/domain/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.uriolus.agenda2agenda.core.domain-mergeReleaseResources-3 /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/domain/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.uriolus.agenda2agenda.core.domain-release-4 /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/domain/build/intermediates/merged_res/release/mergeReleaseResources
+com.uriolus.agenda2agenda.core.domain-main-5 /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/domain/src/main/res
+com.uriolus.agenda2agenda.core.domain-release-6 /Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/domain/src/release/res
