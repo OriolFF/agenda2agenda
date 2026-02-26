@@ -1,7 +1,0 @@
-/Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/data/src/main/java/com/uriolus/agenda2agenda/core/data/local/AgendaDao.kt
-/Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/data/src/main/java/com/uriolus/agenda2agenda/core/data/local/AgendaEventEntity.kt
-/Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/data/src/main/java/com/uriolus/agenda2agenda/core/data/repository/AgendaRepositoryImpl.kt
-/Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/data/build/generated/ksp/debug/kotlin/com/uriolus/agenda2agenda/core/data/local/AgendaDatabase_Impl.kt
-/Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/data/src/main/java/com/uriolus/agenda2agenda/core/data/repository/SettingsRepositoryImpl.kt
-/Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/data/build/generated/ksp/debug/kotlin/com/uriolus/agenda2agenda/core/data/local/AgendaDao_Impl.kt
-/Users/oriol/Documents/development/projectes/Agenda2Agenda2/core/data/src/main/java/com/uriolus/agenda2agenda/core/data/local/AgendaDatabase.kt

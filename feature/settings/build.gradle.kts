@@ -5,7 +5,9 @@ plugins {
 
 android {
     namespace = "com.uriolus.agenda2agenda.feature.settings"
-    compileSdk = 35
+    compileSdk {
+        version = release(36) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         minSdk = 28

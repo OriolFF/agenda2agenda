@@ -49,8 +49,9 @@ class SettingsRepositoryImpl(private val context: Context) : SettingsRepository 
             preferences[PreferencesKeys.PROVIDER] = config.provider.name
             preferences[PreferencesKeys.API_KEY] = config.apiKey
             preferences[PreferencesKeys.MODEL_ID] = config.modelId
-            if (config.customHostUrl != null) {
-                preferences[PreferencesKeys.CUSTOM_HOST_URL] = config.customHostUrl
+            val customUrl = config.customHostUrl
+            if (customUrl != null) {
+                preferences[PreferencesKeys.CUSTOM_HOST_URL] = customUrl
             } else {
                 preferences.remove(PreferencesKeys.CUSTOM_HOST_URL)
             }
